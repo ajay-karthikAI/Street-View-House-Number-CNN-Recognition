@@ -4,5 +4,5 @@
 SVHN_single_grey1.h5
 
 # Excluded notebooks.
-SVHN Digit Recognition*.ipynb
+SVHN Digit Recognition FINAL.ipynb
 edit this file DO NOT RUN.ipynb

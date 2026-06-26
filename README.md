@@ -11,6 +11,7 @@ approaches.
 | --- | --- |
 | `cnn-svhn-street-view-housing-number-digit.ipynb` | CNN-focused notebook with multiple convolutional model iterations and accuracy/loss visualizations. |
 | `Part 4.ipynb` | Neural-network project notebook with data import, preprocessing, model training, and evaluation plots. |
+| `SVHN Digit Recognition .ipynb` | Experiment notebook covering data exploration, baseline classifiers, and ANN models. |
 
 ## Dataset
 
@@ -83,6 +84,8 @@ jupyter notebook
 5. Open `cnn-svhn-street-view-housing-number-digit.ipynb` to review the CNN
    experiments and best reported accuracy.
 6. Open `Part 4.ipynb` for the smaller neural-network workflow.
+7. Open `SVHN Digit Recognition .ipynb` for the broader baseline and ANN
+   experiments.
 
 ## Notes
 
