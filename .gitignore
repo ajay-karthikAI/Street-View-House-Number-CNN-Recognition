@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+
+# Local dataset; exceeds GitHub's normal 100 MB file limit.
+SVHN_single_grey1.h5
+
+# Excluded notebooks.
+SVHN Digit Recognition*.ipynb
+edit this file DO NOT RUN.ipynb
